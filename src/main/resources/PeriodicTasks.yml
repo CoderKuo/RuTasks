@@ -1,0 +1,15 @@
+
+
+# 周期性任务
+
+daily:
+  # 重置时间
+  cron:
+  # 选取配置
+  select:
+    # 模式 random 随机抽取 或 all 全部 或 weight 权重随机
+    mode: random
+    # 数量
+    amount: 4
+  tasks:
+    - ''

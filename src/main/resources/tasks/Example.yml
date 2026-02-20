@@ -1,0 +1,18 @@
+
+
+example:
+  display_name: '示例任务'
+  repeatable: true
+  task:
+    0:
+      objective: mm kill
+      condition:
+        id: ''
+      goal:
+        amount: 10
+  rewards:
+    - type: 'command'
+      cmd:
+        - '[console] xxxx'
+  msg:
+    - ''

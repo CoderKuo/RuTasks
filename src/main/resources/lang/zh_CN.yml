@@ -1,0 +1,5 @@
+
+
+task:
+  start: '%name% 任务开始'
+  complete: '%name% 任务完成'
